@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <link rel="stylesheet" href="styles.css" />
+    <title>Advanced Search</title>
+  </head>
+  <body>
+    <header>
+      <div id="gsearch"><a href="./index.html">Google Search</a></div>
+      <div id="image"><a href="./image.html">Image Search</a></div>
+      <div id="advanced"><a href="./advanced.html">Advanced Search</a></div>
+    </header>
+    <div id="container">
+      <div id="title">Advanced Search</div>
+      <form class="aform" action="https://www.google.com/search">
+        <div class="arow">
+          <span class="findpages">Find pages with...</span>
+          <div class="right">
+            <span class="explain">To do this in the search box</span>
+          </div>
+        </div>
+        <div class="arow">
+          all these words:
+          <div class="right">
+            <input class="atext" type="text" name="as_q" /> yarn
+          </div>
+        </div>
+        <div class="arow">
+          this exact word or phrase:
+          <div class="right">
+            <input class="atext" type="text" name="as_epq" /> "worsted weight"
+          </div>
+        </div>
+        <div class="arow">
+          any of these words:
+          <div class="right">
+            <input class="atext" type="text" name="as_oq" /> wool OR silk
+          </div>
+        </div>
+        <div class="arow">
+          none of these words:
+          <div class="right">
+            <input class="atext" type="text" name="as_eq" /> -acrylic
+          </div>
+        </div>
+        <input class="asubmit" type="submit" value="Advanced Search" />
+      </form>
+    </div>
+  </body>
+</html>
